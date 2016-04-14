@@ -1,4 +1,4 @@
-Bem-vindo(a) ao Na Emenda dos Deputados!
+![](https://github.com/CelioBarros/NaEmendaDeputado/blob/master/imagens/naemenda-06.png)
 
 A iniciativa do projeto veio de um brainstorm de ideias sobre o que seria possível fazer com os dados de maneira que auxiliasse na monitoração de possíveis atos corruptos.
 
