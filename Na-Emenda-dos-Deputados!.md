@@ -10,4 +10,4 @@ O usuário pode selecionar dentre os vários deputados brasileiros e ver seus pe
 
 Não existem outros aplicativos que se usam dos dados dos governo para criar esse perfil dos deputados como fazemos de maneira simples e intuitiva, portanto o Na Emenda dos Deputados se torna uma poderosa ferramenta no combate a corrupção.
 
-![Screenshot](https://github.com/CelioBarros/NaEmendaDeputado/blob/master/imagens/screenshot2%20copy.png)
+![Screenshots](https://github.com/CelioBarros/NaEmendaDeputado/blob/master/imagens/screenshots.png)
